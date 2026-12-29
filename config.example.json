@@ -1,0 +1,30 @@
+{
+ "sources": [
+  "hn",
+  "arxiv",
+  "rss",
+  "github"
+ ],
+ "hn_query": "AI agent",
+ "github_query": "AI agent stars:>500",
+ "arxiv_query": "cat:cs.AI",
+ "rss_feeds": [
+  {
+   "name": "中文科技RSS",
+   "url": "https://www.ithome.com/rss/"
+  }
+ ],
+ "boost_keywords": [
+  "agent",
+  "开源",
+  "本地大模型",
+  "AI"
+ ],
+ "penalty_keywords": [
+  "hiring",
+  "招聘",
+  "软文"
+ ],
+ "title_sim_threshold": 0.75,
+ "per_source_cap": 5
+}
